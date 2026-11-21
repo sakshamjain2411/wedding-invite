@@ -182,6 +182,14 @@
       <h2>Schedule of Events</h2>
       <div class="ornament" aria-hidden="true"><span>✦</span></div>
       <div class="events-list" id="events-list">
+        <article class="event" data-event="sagai">
+          <div class="art-wrap"><img class="wash" src="../img/wash-peach.webp" alt=""><img class="art" src="../img/haldi.webp" alt="Watercolour of the couple at a brass urli with haldi, parasols and marigolds"></div>
+          <p class="when">Monday &middot; 21st December 2026</p>
+          <h3 class="sheen-text">Sagai</h3>
+          <p class="meta">11:30 AM &middot; Elite Park Inn</p>
+          <p class="dress">Dress code: Traditionals <i style="background:#E9C46A"></i><i style="background:#F4CDB0"></i></p>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=26.981638,75.6873018" target="_blank" rel="noopener">Get directions</a>
+        </article>
         <article class="event" data-event="haldi">
           <div class="art-wrap"><img class="wash" src="../img/wash-peach.webp" alt=""><img class="art" src="../img/haldi.webp" alt="Watercolour of the couple at a brass urli with haldi, parasols and marigolds"></div>
           <p class="when">Tuesday &middot; 22nd December 2026</p>
@@ -595,7 +603,7 @@
 
 /* ================= Event visibility ================= */
 (function(){
-  const CODE_MAP = {q7:"haldi",x2:"mayra",j9:"sangeet",w4:"barat",n6:"varmala",t3:"pheras"};
+  const CODE_MAP = {z5:"sagai",q7:"haldi",x2:"mayra",j9:"sangeet",w4:"barat",n6:"varmala",t3:"pheras"};
   const k = new URLSearchParams(location.search).get("k") || "";
   const slugs = new Set((k.match(/.{2}/g)||[]).map(c=>CODE_MAP[c]).filter(Boolean));
   document.querySelectorAll(".event[data-event]").forEach(el => {
