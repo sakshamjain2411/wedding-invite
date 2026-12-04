@@ -607,7 +607,7 @@
 /* ================= Event visibility ================= */
 (function(){
   const CODE_MAP = {z5:"sagai",q7:"haldi",x2:"mayra",j9:"sangeet",w4:"barat",n6:"varmala",t3:"pheras"};
-  const k = new URLSearchParams(location.search).get("k") || "";
+  const k = new URLSearchParams(location.search).get("v") || "";
   const slugs = new Set((k.match(/.{2}/g)||[]).map(c=>CODE_MAP[c]).filter(Boolean));
   document.querySelectorAll(".event[data-event]").forEach(el => {
     if (slugs.has(el.dataset.event)) el.style.display = "block";
